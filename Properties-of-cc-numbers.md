@@ -1,3 +1,5 @@
+This is just a note for now. :-(
+
 account number max length: 12 digits  
 issuer identifier number (IIN/BIN): first 6 digits  
 major industry identifier (MII): first leading digit  
